@@ -1,8 +1,34 @@
-# Orbe: asistente de voz para manejar el Mac
+# Orbe · Tu Mac por voz
 
-Orbe es una bola flotante de partículas que vive en la pantalla. Le hablas, te entiende, trabaja por ti en el computador y te responde con voz. Oye y habla dentro del Mac; el razonamiento lo hace Claude Code.
+«Abre los dos proyectos en el monitor vertical, pídele a cada agente que lea dónde quedamos y deja mis tareas de Notion en la pantalla principal».
 
-Este repositorio no trae el código: trae **la guía para reconstruirla**. Está escrita para que se la pegues a tu agente de programación (por ejemplo, Claude Code) y él la arme en tu Mac, paso a paso y probando cada parte.
+Esa es la idea de Orbe. Le dices cómo quieres retomar el trabajo y la esfera te responde en voz alta. En este ejemplo, cada proyecto queda abierto en su propia terminal, con el contexto recuperado y a la espera de tu siguiente instrucción.
+
+## Qué puedes pedirle
+
+| Prueba a decirle | Qué hace |
+|---|---|
+| «Abre estas aplicaciones y ordena las ventanas en el segundo monitor» | Abre aplicaciones, mueve las ventanas y permite deshacer el cambio de distribución. |
+| «Retoma estos dos proyectos en paralelo» | Abre las carpetas configuradas e inicia una sesión de Claude Code en cada una. Puede pedirles que lean el último *handoff*, la nota que resume avances, decisiones y pendientes. |
+| «Pregúntale a la terminal del sitio web en qué quedó y dile que siga con la portada» | Consulta el estado de esa sesión, le transmite la instrucción y te comunica el resultado. Puedes dirigir varias terminales sin cambiar de ventana. |
+| «Abre mi tablero de tareas en Notion» | Puede abrir una aplicación o una página, identificar controles, hacer clic y comprobar el resultado. La navegación automatizada usa un navegador separado y requiere la configuración indicada abajo. |
+| «¿Dónde está ese botón?» | Puede señalar un elemento en pantalla para que tú hagas el siguiente paso. |
+
+## Cómo se conecta con tus herramientas
+
+Orbe hace de intermediario entre tu voz y una sesión de **Claude Code**. Por eso puedes usar por voz las herramientas que esa sesión ya tenga conectadas y autorizadas. Si tu agente tiene acceso a Notion o a tus servicios de publicación, puedes pedirle que los use. Cada integración conserva sus permisos y requiere su propia configuración.
+
+También puedes pedirle que abra ChatGPT en el navegador e interactuar con él mediante una sesión iniciada. La guía usa Claude Code como agente principal. Para controlar una terminal de Codex directamente habría que adaptar la conexión con las terminales. Las suscripciones de Claude y ChatGPT son independientes.
+
+## Qué ocurre en tu Mac y qué consume tu plan
+
+- **En tu Mac** se muestra la esfera, se transcribe tu voz y se genera la respuesta hablada. Puedes elegir qué voz clonar aportando una grabación propia o autorizada y su transcripción. Cada persona puede configurar su propia voz.
+- **En Claude Code** se procesan las instrucciones que recibe el agente y se ejecutan las tareas con sus herramientas. La espera en silencio no consume minutos de voz de Claude. Las solicitudes y las sesiones en paralelo sí consumen tu cupo.
+- **Para empezar**, [Claude Pro](https://claude.com/pricing) incluye Claude Code por US$20 al mes con facturación mensual. Las integraciones opcionales pueden tener costos y límites propios. Revisa abajo qué datos se envían a cada servicio antes de conectar tus cuentas.
+
+## Qué incluye este repositorio
+
+Aquí tienes la guía para construir tu propia versión con un agente de programación. Incluye instrucciones por etapas, requisitos y pruebas. Las conexiones, los proyectos y la muestra de voz los eliges tú.
 
 ## Cómo usar esta guía
 
